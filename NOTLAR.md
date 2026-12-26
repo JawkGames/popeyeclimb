@@ -24,13 +24,15 @@ Tür: klasik bina tırmanma oyunu. Popeye (sırtı dönük) liman binasının ce
 ## Reklam
 Bölüm sonu geçiş reklamı (en az 100 sn arayla), oyun bitince devam için ödüllü reklam (hazır değilse ödüllü geçiş). Tarayıcıda reklam yok, devam ücretsiz.
 
-## AdMob
+## AdMob (ana yayıncı hesabı pub-7983529419004158)
 | Birim | Kimlik |
 |---|---|
-| Uygulama (Android) | (boş) |
-| Geçiş | (boş) |
-| Ödüllü | (boş) |
-| Ödüllü geçiş | (boş) |
+| Uygulama (Android) | ca-app-pub-7983529419004158~2322478093 |
+| Geçiş | ca-app-pub-7983529419004158/8371368353 |
+| Ödüllü (1 Life) | ca-app-pub-7983529419004158/3119041676 |
+| Ödüllü geçiş (1 Life) | ca-app-pub-7983529419004158/3741344851 |
+AdMob'da uygulama "mağazada değil" olarak açıldı; Play'e çıkınca mağaza bağlanmalı ve app-ads.txt doğrulanmalı.
 
 ## Sürüm geçmişi
+- v0.02 (2026-12-26): gerçek AdMob kimlikleri.
 - v0.01 (2026-12-26): ilk sürüm. Görseller Popeye Cube'dan (ChatGPT sayfaları), bina / panjur / çatı / kapak kodla. Sesler Popeye Snake ile aynı (CC0).
