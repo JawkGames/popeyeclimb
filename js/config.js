@@ -14,7 +14,7 @@ export const AD_CONFIG = {
 };
 
 export const C = {
-  surum: '0.02',
+  surum: '0.03',
   cols: 5, // binada pencere sütunu
   colW: 124, // sütun genişliği (px)
   floorH: 112, // kat yüksekliği (px)

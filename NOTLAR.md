@@ -34,5 +34,6 @@ Bölüm sonu geçiş reklamı (en az 100 sn arayla), oyun bitince devam için ö
 AdMob'da uygulama "mağazada değil" olarak açıldı; Play'e çıkınca mağaza bağlanmalı ve app-ads.txt doğrulanmalı.
 
 ## Sürüm geçmişi
+- v0.03 (2026-12-26): tarayıcıda (raw.githack) ana ekranda kalma düzeltildi: test sunucusu görselleri başka kökenden verdiği için tuval kirleniyor, sahne açılmıyordu; sprite sayfaları artık CORS ile (`crossOrigin`) yükleniyor.
 - v0.02 (2026-12-26): gerçek AdMob kimlikleri.
 - v0.01 (2026-12-26): ilk sürüm. Görseller Popeye Cube'dan (ChatGPT sayfaları), bina / panjur / çatı / kapak kodla. Sesler Popeye Snake ile aynı (CC0).
